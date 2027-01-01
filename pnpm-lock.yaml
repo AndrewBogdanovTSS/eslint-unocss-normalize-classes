@@ -192,8 +192,8 @@ importers:
         specifier: ^66.6.8
         version: 66.10.5
       synckit:
-        specifier: ^0.11.13
-        version: 0.11.13
+        specifier: ^0.12.0
+        version: 0.12.6
     devDependencies:
       '@arethetypeswrong/core':
         specifier: ^0.18.5
@@ -1774,6 +1774,10 @@ packages:
 
   synckit@0.11.13:
     resolution: {integrity: sha512-eNRKgb3z66Yp3D2CixVujOUvXLFUTij/zVnV8KRyvFdQwpz7I5DS8UfRkTeLzb64u+dkzDSdelE24izu+zSSUg==}
+    engines: {node: ^14.18.0 || >=16.0.0}
+
+  synckit@0.12.6:
+    resolution: {integrity: sha512-Z1YecCftKMEqT0teqsrVHY7NmPbpzf9kS5Jtxg+iVsCvf7QEXAZV26kEeiH5XWx4bmUwnHyN3mBEy8IDTq7h8g==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
   tinybench@6.2.6:
@@ -3399,6 +3403,10 @@ snapshots:
   std-env@4.3.0: {}
 
   synckit@0.11.13:
+    dependencies:
+      '@pkgr/core': 0.3.6
+
+  synckit@0.12.6:
     dependencies:
       '@pkgr/core': 0.3.6
 

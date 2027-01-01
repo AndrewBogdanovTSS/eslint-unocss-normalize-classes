@@ -90,7 +90,7 @@
   "dependencies": {
     "@unocss/config": "^66.6.8",
     "@unocss/core": "^66.6.8",
-    "synckit": "^0.11.13"
+    "synckit": "^0.12.0"
   },
   "devDependencies": {
     "@arethetypeswrong/core": "^0.18.5",
