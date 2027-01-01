@@ -10,5 +10,5 @@
 # exact source of truth. Two exact versions would only be two things to keep in
 # sync, and the one below would lose.
 [tools]
-node = "24.14.1"
+node = "24.24.0"
 pnpm = "12"
