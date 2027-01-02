@@ -25,7 +25,7 @@ jobs:
           # version this package is developed and released on, so the artifact
           # every other job downloads is produced by a toolchain that has
           # actually been run, rather than by the newest one available.
-          node-version: '24'
+          node-version: '26'
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck
@@ -75,7 +75,7 @@ jobs:
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v5
         with:
-          node-version: '24'
+          node-version: '26'
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - uses: actions/download-artifact@v4
